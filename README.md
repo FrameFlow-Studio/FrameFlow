@@ -40,7 +40,7 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Nifemie/FrameFlow.git
+   git clone https://github.com/FrameFlow-Studio/FrameFlow.git
    cd FrameFlow
    ```
 

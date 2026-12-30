@@ -48,7 +48,7 @@ flutter config --enable-windows-desktop
 
 ```cmd
 cd %USERPROFILE%\Desktop
-git clone https://github.com/Nifemie/FrameFlow.git frameflow
+git clone https://github.com/FrameFlow-Studio/FrameFlow.git frameflow
 cd frameflow
 git switch Smile-Branch
 ```
